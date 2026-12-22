@@ -1,20 +1,19 @@
-
 import streamlit as st
 
 st.set_page_config(
-    page_title="DeliveryCare AI",
-    page_icon="📦",
+    page_title="Synapse AI",
+    page_icon="🧠",
     layout="wide",
     initial_sidebar_state="expanded"
 )
 
-st.title("📦 DeliveryCare AI")
-st.subheader("Intelligent Delivery Support and Document Analysis")
+st.title("🧠 Synapse AI")
+st.subheader("An Integrated Artificial Intelligence Platform")
 
 st.write(
-    "An AI-powered application combining document processing, "
-    "customer feedback intelligence, document question answering "
-    "and computer vision."
+    "Synapse AI brings together four AI Engineering applications "
+    "into a single platform, demonstrating document intelligence, "
+    "machine learning, natural language processing, RAG and computer vision."
 )
 
 st.divider()
@@ -23,23 +22,35 @@ col1, col2 = st.columns(2)
 
 with col1:
     st.subheader("📄 Smart Document Reader")
-    st.write("Extract invoice information using OCR and OpenCV.")
+    st.write(
+        "Extract and analyze text from documents using OCR "
+        "and OpenCV image preprocessing."
+    )
 
     st.subheader("💬 Customer Feedback Intelligence")
-    st.write("Analyze customer sentiment and complaint categories.")
+    st.write(
+        "Analyze customer feedback, identify sentiment "
+        "and classify feedback into relevant categories."
+    )
 
 with col2:
     st.subheader("🤖 Intelligent Document QA")
-    st.write("Ask questions about uploaded documents using RAG.")
+    st.write(
+        "Upload documents and ask questions using "
+        "semantic search, BM25 and Retrieval-Augmented Generation."
+    )
 
     st.subheader("🔍 Smart Object Detection")
-    st.write("Detect and analyze objects using YOLO and OpenCV.")
+    st.write(
+        "Detect and identify objects in images using "
+        "OpenCV and YOLOv8."
+    )
 
 st.divider()
 
 st.info(
-    "Select one of the four project modules from the sidebar "
-    "to begin."
+    "Select any of the four AI applications from the sidebar "
+    "to explore its functionality."
 )
 
-st.caption("DeliveryCare AI | AI Engineering Mini Project")
+st.caption("Synapse AI | AI Engineering Project")
