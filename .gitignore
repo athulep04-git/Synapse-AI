@@ -1,0 +1,41 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Uploaded documents and private data
+data/invoices/*
+data/feedback/*
+data/rag_documents/*
+data/product_images/*
+data/evaluation/*
+
+# Results
+results/*
+
+# Preserve empty folders
+!**/.gitkeep
